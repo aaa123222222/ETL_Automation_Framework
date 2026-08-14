@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Generated reports
+reports/
+
+# Configuration / secrets
+config/config.ini
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
